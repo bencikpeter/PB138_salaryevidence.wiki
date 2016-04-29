@@ -1,15 +1,29 @@
-# Evidencia príjmov
+# Salary accounting
 
-Táto aplikácia postavená na platforme Java sa bude zaoberať evidenciou príjmov zamestnancov spoločnosti. Umožní generovať faktúry vo formáte PDF a  Docbook a bude poskytovať štatistické funkcie na analýzu personálnych výdavkov spoločnosti. POdporuje taktiež evidenciu faktúr za určité zvolené obdobie.
+This application build on Java patform will serve the purpose of keeping track of employment report of an employee. It alows user to generate invoces in PDF and Docbook formats and will provide statistical data such as sum of total workhours and rent according to given time range.
 
-## Členovia týmu
-###Vedúci projektu
+
+##Team Leader
 [Peter Benčík](https://github.com/bencikpeter)
-###Vývojár
-[Peter Tirala]()
-###Vývojár
+## Other Members
+[Peter Tirala](https://github.com/pTirala)
+
 [Tomáš Ježek]()
-###Vývojár
-[Oldřich Konečný]()
+
+[Oldřich Konečný](https://github.com/oldrichKonecny)
+
+###Role distribution
+[Peter Tirala](https://github.com/pTirala)
+ *__Business Logic__ (executing user requests, binding other parts together)*
+
+[Peter Benčík](https://github.com/bencikpeter)
+ *__Data Manipulation Library__ (XML -> DocBook, DocBook -> PDF, Xml schema, Java Api to access transformation scripts)*
+
+[Oldřich Konečný](https://github.com/oldrichKonecny)
+*__Data storage__ (Configure database, Create Data Model, Java CRUD API to relevant entities)*
+
+[Tomáš Ježek]()
+*__GUI__ (drawing layout, implementation, binding to business logic,etc…)*
+
 ###Konzultant
 [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek)
