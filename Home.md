@@ -25,5 +25,5 @@ This application build on Java patform will serve the purpose of keeping track o
 [Tomáš Ježek](https://github.com/tomas-jezek)
 *__GUI__ (drawing layout, implementation, binding to business logic,etc…)*
 
-###Konzultant
+###Consultant
 [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek)
