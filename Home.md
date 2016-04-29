@@ -8,7 +8,7 @@ This application build on Java patform will serve the purpose of keeping track o
 ## Other Members
 [Peter Tirala](https://github.com/pTirala)
 
-[Tomáš Ježek]()
+[Tomáš Ježek](https://github.com/tomas-jezek)
 
 [Oldřich Konečný](https://github.com/oldrichKonecny)
 
@@ -22,7 +22,7 @@ This application build on Java patform will serve the purpose of keeping track o
 [Oldřich Konečný](https://github.com/oldrichKonecny)
 *__Data storage__ (Configure database, Create Data Model, Java CRUD API to relevant entities)*
 
-[Tomáš Ježek]()
+[Tomáš Ježek](https://github.com/tomas-jezek)
 *__GUI__ (drawing layout, implementation, binding to business logic,etc…)*
 
 ###Konzultant
