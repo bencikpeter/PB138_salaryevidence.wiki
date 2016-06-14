@@ -31,6 +31,9 @@ This application build on Java patform will serve the purpose of keeping track o
 ##Final reports
 
 [Peter Benčík](https://github.com/bencikpeter/PB138_salaryevidence/blob/gh-pages/zaverecne_spravy/dokumentace-transformations.xml)
+
 [Peter Tirala](https://github.com/bencikpeter/PB138_salaryevidence/blob/gh-pages/zaverecne_spravy/Dokumentacia-bl.xml)
+
 [Oldřich Konečný](https://github.com/bencikpeter/PB138_salaryevidence/blob/gh-pages/zaverecne_spravy/Dokumentace-db.xml)
+
 [Tomáš Ježek](https://github.com/bencikpeter/PB138_salaryevidence/blob/gh-pages/zaverecne_spravy/Dokumentace-gui.xml)
