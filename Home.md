@@ -13,7 +13,7 @@ This application build on Java patform will serve the purpose of keeping track o
 [Oldřich Konečný](https://github.com/oldrichKonecny)
 
 ###Role distribution
-[Peter Tirala](https://github.com/pTirala)
+[Peter Tirala](https://github.com/pTirala) 
  *__Business Logic__ (executing user requests, binding other parts together)*
 
 [Peter Benčík](https://github.com/bencikpeter)
@@ -27,3 +27,8 @@ This application build on Java patform will serve the purpose of keeping track o
 
 ###Supervisor
 [Mgr. Luděk Bártek, Ph.D.](https://github.com/ludekbartek)
+
+##Final reports
+
+[]()
+[]()
