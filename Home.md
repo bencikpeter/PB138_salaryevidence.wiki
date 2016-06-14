@@ -1,6 +1,6 @@
 # Salary accounting
 
-This application build on Java patform will serve the purpose of keeping track of employment report of an employee. It alows user to generate invoces in PDF and Docbook formats and will provide statistical data such as sum of total workhours and rent according to given time range.
+This application build on Java patform will serve the purpose of keeping track of employment report of an employee. It alows user to generate invoces in PDF and Docbook formats, containing wokring hours and positions on each day and sum of total working hours and salary, depending on positions
 
 
 ##Team Leader
